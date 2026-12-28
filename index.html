@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rạp Chiếu Xuân — Tổng Hợp Chương Trình Tết Trên YouTube</title>
+  <meta name="description" content="Tổng hợp phim hài Tết, Cậu Út Cậu Con Cúc của Huỳnh Lập, Táo Quân, Gala Cười, Sóng Xuân và nhạc Tết trên YouTube để cả nhà cùng cày dịp Tết Đinh Mùi 2027.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-wrap">
+    <!-- Thanh điều hướng gọn gàng -->
+    <header class="topbar">
+      <a href="#top" class="brand" aria-label="Rạp Chiếu Xuân — Trang chủ">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14z"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Rạp Chiếu Xuân</strong>
+          <small>Tết Đinh Mùi · 2027</small>
+        </span>
+      </a>
+
+      <nav class="topbar-actions" aria-label="Thao tác nhanh">
+        <a href="https://nhoangchinh.github.io/boc-li-xi-tet/" target="_blank" rel="noopener" class="nav-pill" title="Mở web Bốc Lì Xì Khai Xuân">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="3" width="16" height="18" rx="2"></rect>
+            <path d="M4 9l8 4 8-4"></path>
+          </svg>
+          <span>Bốc Lì Xì</span>
+        </a>
+
+        <button type="button" class="btn btn-gold btn-sm" id="btn-open-add">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+          </svg>
+          <span>Thêm link</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- Hero Spotlight: Cậu Út Cậu Con Cúc -->
+      <section class="hero-banner" aria-labelledby="hero-title">
+        <img src="assets/cinema-hero.jpg" alt="" class="hero-bg-img" aria-hidden="true">
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <p class="hero-kicker">
+            <span class="kicker-dot" aria-hidden="true"></span>
+            Tuyển tập nổi bật · Huỳnh Lập Official
+          </p>
+          <h1 class="hero-title" id="hero-title">Cậu Út Cậu Con Cúc</h1>
+          <p class="hero-desc">
+            Trọn bộ <strong>Phần 1 đến Phần 5 (2022–2026)</strong> cùng tập Ngoại Truyện — kèm <strong>Táo Quân, Gala Cười, Gia Đình Cục Súc, Đại Gia Chân Đất &amp; Nhạc Tết</strong> để cả nhà quây quần cày xuyên mùa xuân.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-crimson" id="btn-hero-play-p1">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14z"></path>
+              </svg>
+              <span>Cày từ Phần 1</span>
+            </button>
+            <button type="button" class="btn btn-glass" id="btn-hero-play-p5">
+              <span>Xem Phần 5 (2026)</span>
+            </button>
+          </div>
+
+          <div class="hero-stats" aria-live="polite">
+            <span id="stat-total-shows">28 chương trình</span>
+            <span aria-hidden="true">·</span>
+            <span id="stat-watched-count">Đã cày 0 / 28</span>
+            <span aria-hidden="true">·</span>
+            <span id="stat-saved-count">0 đã lưu</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Thanh lọc danh mục & tìm kiếm -->
+      <section class="filter-bar" aria-label="Bộ lọc và tìm kiếm chương trình">
+        <div class="category-tabs" id="category-tabs" role="tablist" aria-label="Danh mục chương trình"></div>
+
+        <div class="search-controls">
+          <div class="search-box">
+            <svg class="icon-svg search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="search-input"
+              placeholder="Tìm Cậu Út, Táo Quân, Đen Vâu..."
+              aria-label="Tìm chương trình Tết"
+              autocomplete="off"
+            >
+          </div>
+
+          <button type="button" class="filter-toggle" id="btn-unwatched-only" aria-pressed="false">
+            <span>Chưa xem</span>
+          </button>
+
+          <button type="button" class="filter-toggle" id="btn-random-show" title="Gợi ý ngẫu nhiên một chương trình để cày">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 3 21 3 21 8"></polyline>
+              <line x1="4" y1="20" x2="21" y2="3"></line>
+              <polyline points="21 16 21 21 16 21"></polyline>
+              <line x1="15" y1="15" x2="21" y2="21"></line>
+            </svg>
+            <span>Xem gì?</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Lưới video chương trình Tết -->
+      <section class="catalog-section" aria-label="Danh sách chương trình Tết trên YouTube">
+        <div class="catalog-header">
+          <h2 class="catalog-title" id="catalog-heading">Tất cả chương trình</h2>
+          <span class="catalog-count" id="catalog-count">28 mục</span>
+        </div>
+
+        <div class="video-grid" id="video-grid" role="list"></div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <p class="empty-title">Không tìm thấy chương trình phù hợp</p>
+          <p class="empty-desc">Thử xóa từ khóa tìm kiếm, tắt lọc “Chưa xem” hoặc tự dán thêm link YouTube bạn thích nhé!</p>
+          <button type="button" class="btn btn-glass" id="btn-reset-filters">Hiển thị tất cả</button>
+        </div>
+      </section>
+
+      <!-- Gợi ý playlist trọn bộ chính chủ -->
+      <section class="playlist-section" aria-labelledby="playlist-heading">
+        <h2 class="playlist-title" id="playlist-heading">Playlist trọn bộ trên YouTube</h2>
+        <div class="playlist-grid" id="playlist-grid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Rạp Chiếu Xuân · Tổng hợp đường dẫn công khai từ các kênh YouTube chính chủ để cả nhà tiện xem dịp <strong>Tết Đinh Mùi 2027</strong>.</p>
+      <p class="footer-note">Danh sách “Đã xem”, “Đã lưu” và link bạn tự thêm được lưu tự động trên trình duyệt của thiết bị này.</p>
+    </footer>
+  </div>
+
+  <!-- Modal Rạp Chiếu (YouTube Player + Danh sách tập / cày tiếp) -->
+  <dialog id="player-dialog" class="modal player-modal" aria-labelledby="player-title">
+    <div class="player-shell">
+      <div class="player-top">
+        <div class="player-heading-wrap">
+          <span class="player-channel" id="player-channel">Huỳnh Lập Official</span>
+          <h2 class="player-title" id="player-title">Cậu Út Cậu Con Cúc — Phần 1</h2>
+        </div>
+        <button type="button" class="modal-close" id="btn-close-player" aria-label="Đóng trình phát">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="player-frame-wrap">
+        <iframe
+          id="yt-iframe"
+          title="Trình phát YouTube"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <!-- Chuyển tập nhanh cho series (VD: Cậu Út Cậu Con Cúc P1..P5..NT) -->
+      <div class="series-strip" id="series-strip" hidden>
+        <span class="series-label">Chọn tập cày liền mạch:</span>
+        <div class="series-chips" id="series-chips"></div>
+      </div>
+
+      <div class="player-bottom">
+        <p class="player-desc" id="player-desc"></p>
+
+        <div class="player-actions">
+          <button type="button" class="btn btn-sm btn-glass" id="btn-player-watched" aria-pressed="false">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span id="player-watched-label">Đánh dấu đã xem</span>
+          </button>
+
+          <button type="button" class="btn btn-sm btn-glass" id="btn-player-save" aria-pressed="false">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+            <span id="player-save-label">Lưu cày sau</span>
+          </button>
+
+          <button type="button" class="btn btn-sm btn-gold" id="btn-player-next">
+            <span>Tập / mục tiếp theo</span>
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+
+          <a id="btn-open-yt" href="#" target="_blank" rel="noopener" class="btn btn-sm btn-outline-light">
+            <span>Mở trên YouTube</span>
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+          </a>
+        </div>
+
+        <p class="player-tip">Mẹo: Nếu video không phát trực tiếp trong khung (do chủ kênh hạn chế nhúng hoặc đang mở tệp nội bộ), bấm <strong>Mở trên YouTube</strong> nhé.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Modal thêm link YouTube cá nhân -->
+  <dialog id="add-dialog" class="modal add-modal" aria-labelledby="add-title">
+    <form class="add-panel" id="add-form">
+      <div class="add-header">
+        <div>
+          <h2 class="add-title" id="add-title">Thêm Chương Trình YouTube</h2>
+          <p class="add-subtitle">Dán bất kỳ đường dẫn video YouTube nào bạn muốn lưu vào danh sách cày Tết.</p>
+        </div>
+        <button type="button" class="modal-close" id="btn-close-add" aria-label="Đóng hộp thêm video">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="add-body">
+        <div class="form-row">
+          <label for="add-url">Link YouTube hoặc Video ID <span class="req">*</span></label>
+          <input type="text" id="add-url" placeholder="VD: https://www.youtube.com/watch?v=aw6rLeAo4gk" required autocomplete="off">
+        </div>
+
+        <div class="form-row">
+          <label for="add-name">Tên chương trình <span class="req">*</span></label>
+          <input type="text" id="add-name" maxlength="80" placeholder="VD: Hài Tết Nhà Ngoại 2027" required autocomplete="off">
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-row">
+            <label for="add-channel">Tên kênh (tuỳ chọn)</label>
+            <input type="text" id="add-channel" maxlength="50" placeholder="VD: Kênh Chính Chủ" autocomplete="off">
+          </div>
+          <div class="form-row">
+            <label for="add-category">Danh mục</label>
+            <select id="add-category">
+              <option value="hai-tet">Hài Tết &amp; Web Drama</option>
+              <option value="cau-ut">Cậu Út Cậu Con Cúc</option>
+              <option value="tao-quan">Táo Quân &amp; Gala Cười</option>
+              <option value="nhac-tet">Nhạc Tết &amp; Sóng Xuân</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="form-error" id="add-error" role="alert" hidden></p>
+      </div>
+
+      <div class="add-footer">
+        <button type="button" class="btn btn-glass" id="btn-cancel-add">Hủy</button>
+        <button type="submit" class="btn btn-gold">Lưu vào danh sách</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/catalog.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
