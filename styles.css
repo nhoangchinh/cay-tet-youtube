@@ -875,7 +875,7 @@ select:focus-visible {
 
 /* Rạp Chiếu Player Modal */
 .player-modal {
-  max-width: min(95vw, 960px);
+  max-width: min(94vw, 820px);
 }
 
 .player-shell {
@@ -884,7 +884,7 @@ select:focus-visible {
   border: 1px solid var(--border-strong);
   box-shadow: var(--shadow-modal);
   overflow: hidden;
-  max-height: 93vh;
+  max-height: 94vh;
   display: flex;
   flex-direction: column;
 }
